@@ -1,0 +1,15 @@
+bin/
+obj/
+*.user
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.tmp
+*.log
+*.cache
+*.bak
+*.orig
+*.lscache
